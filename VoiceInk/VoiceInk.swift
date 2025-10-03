@@ -17,6 +17,7 @@ struct VoiceInkApp: App {
     @StateObject private var aiService = AIService()
     @StateObject private var enhancementService: AIEnhancementService
     @StateObject private var activeWindowService = ActiveWindowService.shared
+    @StateObject private var phoneConnectivityManager: PhoneConnectivityManager
     @AppStorage("hasCompletedOnboarding") private var hasCompletedOnboarding = false
     @AppStorage("enableAnnouncements") private var enableAnnouncements = true
     
@@ -85,6 +86,12 @@ struct VoiceInkApp: App {
         activeWindowService.configureWhisperState(whisperState)
         _activeWindowService = StateObject(wrappedValue: activeWindowService)
         
+        let phoneConnectivityManager = PhoneConnectivityManager(
+            whisperState: whisperState,
+            modelContext: container.mainContext
+        )
+        _phoneConnectivityManager = StateObject(wrappedValue: phoneConnectivityManager)
+        
         // Ensure no lingering recording state from previous runs
         Task {
             await whisperState.resetOnLaunch()
@@ -103,6 +110,7 @@ struct VoiceInkApp: App {
                     .environmentObject(menuBarManager)
                     .environmentObject(aiService)
                     .environmentObject(enhancementService)
+                    .environmentObject(phoneConnectivityManager)
                     .modelContainer(container)
                     .onAppear {
                         updaterViewModel.silentlyCheckForUpdates()
