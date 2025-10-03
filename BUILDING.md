@@ -5,9 +5,10 @@ This guide provides detailed instructions for building VoiceInk from source.
 ## Prerequisites
 
 Before you begin, ensure you have:
-- macOS 14.0 or later
-- Xcode (latest version recommended)
-- Swift (latest version recommended)
+- macOS 14.0 or later (for macOS development)
+- Xcode 15.0 or later
+- Swift 5.9 or later
+- iOS 16.0+ device or simulator (for iOS development)
 
 ## Building whisper.cpp Framework
 
@@ -54,6 +55,34 @@ cd VoiceInk
    - Run the test suite before making changes
    - Ensure all tests pass after your modifications
 
+## Building for iOS/iPadOS
+
+To build the iOS version with keyboard extension:
+
+1. **Setup iOS Targets**
+   ```bash
+   ./setup_ios_targets.sh
+   ```
+   Follow the instructions provided by the script to add iOS targets in Xcode.
+
+2. **Configure App Groups**
+   - Add App Group capability to both iOS app and keyboard extension
+   - Use identifier: `group.com.voiceink.app`
+
+3. **Add iOS Files**
+   - The iOS app files are in `VoiceInkiOS/`
+   - The keyboard extension files are in `VoiceInkKeyboard/`
+   - Add these to their respective targets in Xcode
+
+4. **Configure Bundle Identifiers**
+   - iOS App: `com.voiceink.app`
+   - Keyboard Extension: `com.voiceink.app.VoiceInkKeyboard`
+
+5. **Build and Run**
+   - Select the VoiceInkiOS scheme
+   - Choose your target device/simulator
+   - Build and run (Cmd+R)
+
 ## Troubleshooting
 
 If you encounter any build issues:
@@ -62,5 +91,6 @@ If you encounter any build issues:
 3. Check Xcode and macOS versions
 4. Verify all dependencies are properly installed
 5. Make sure whisper.xcframework is properly built and linked
+6. For iOS: Ensure App Groups are properly configured
 
 For more help, please check the [issues](https://github.com/Beingpax/VoiceInk/issues) section or create a new issue. 
