@@ -38,6 +38,7 @@ My goal is to make it **the most efficient and privacy-focused voice-to-text sol
 - 📝 **Personal Dictionary**: Train the AI to understand your unique terminology with custom words, industry terms, and smart text replacements
 - 🔄 **Smart Modes**: Instantly switch between AI-powered modes optimized for different writing styles and contexts
 - 🤖 **AI Assistant**: Built-in voice assistant mode for a quick chatGPT like conversational assistant
+- 📱 **iOS/iPadOS Support**: Native iOS app with custom keyboard extension for voice input in any app
 
 ## Get Started
 
@@ -56,7 +57,8 @@ As an open-source project, you can build VoiceInk yourself by following the inst
 
 ## Requirements
 
-- macOS 14.0 or later
+- macOS 14.0 or later (for macOS app)
+- iOS 16.0 or later (for iOS/iPadOS app)
 
 ## Documentation
 
