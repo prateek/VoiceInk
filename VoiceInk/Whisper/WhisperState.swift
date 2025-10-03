@@ -308,7 +308,7 @@ class WhisperState: NSObject, ObservableObject {
             text = text.trimmingCharacters(in: .whitespacesAndNewlines)
 
             if UserDefaults.standard.object(forKey: "IsTextFormattingEnabled") as? Bool ?? true {
-                text = WhisperTextFormatter.format(text)
+                text = TranscriptionFormatter.format(text)
             }
 
             if UserDefaults.standard.bool(forKey: "IsWordReplacementEnabled") {

@@ -120,7 +120,7 @@ class AudioTranscriptionManager: ObservableObject {
                 let powerModeEmoji = (activePowerModeConfig?.isEnabled == true) ? activePowerModeConfig?.emoji : nil
 
                 if UserDefaults.standard.object(forKey: "IsTextFormattingEnabled") as? Bool ?? true {
-                    text = WhisperTextFormatter.format(text)
+                    text = TranscriptionFormatter.format(text)
                 }
 
                 // Apply word replacements if enabled
