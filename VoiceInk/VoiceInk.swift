@@ -26,6 +26,9 @@ struct VoiceInkApp: App {
     // Transcription auto-cleanup service for zero data retention
     private let transcriptionAutoCleanupService = TranscriptionAutoCleanupService.shared
     
+    // watchOS connectivity manager
+    private let connectivityManager = MacOSConnectivityManager.shared
+    
     init() {
         do {
             let schema = Schema([
@@ -84,6 +87,9 @@ struct VoiceInkApp: App {
         activeWindowService.configure(with: enhancementService)
         activeWindowService.configureWhisperState(whisperState)
         _activeWindowService = StateObject(wrappedValue: activeWindowService)
+        
+        // Configure watchOS connectivity
+        connectivityManager.configure(with: whisperState)
         
         // Ensure no lingering recording state from previous runs
         Task {
