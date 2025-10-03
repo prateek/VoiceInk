@@ -56,6 +56,7 @@
 		E11473CD2CBE0F0B00318EE4 /* VoiceInkUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VoiceInkUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E1B2DCAA2E3DE70A008DFD68 /* whisper.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = whisper.xcframework; path = "../whisper.cpp/build-apple/whisper.xcframework"; sourceTree = "<group>"; };
 		E1CE28772E4336150082B758 /* whisper.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = whisper.xcframework; path = "../build-apple/whisper.xcframework"; sourceTree = "<group>"; };
+		E2F0A0022F00000100000001 /* VoiceInkWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VoiceInkWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -72,6 +73,16 @@
 		E11473D02CBE0F0B00318EE4 /* VoiceInkUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = VoiceInkUITests;
+			sourceTree = "<group>";
+		};
+		E2F0B0012F00000100000001 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E2F0A0012F00000100000001 /* VoiceInkWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VoiceInkWatch;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -105,6 +116,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E2F0A0042F00000100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -114,6 +132,8 @@
 				E11473B22CBE0F0A00318EE4 /* VoiceInk */,
 				E11473C62CBE0F0B00318EE4 /* VoiceInkTests */,
 				E11473D02CBE0F0B00318EE4 /* VoiceInkUITests */,
+				E2F0B0012F00000100000001 /* Shared */,
+				E2F0A0012F00000100000001 /* VoiceInkWatch */,
 				E114741C2CBE1DE200318EE4 /* Frameworks */,
 				E11473B12CBE0F0A00318EE4 /* Products */,
 			);
@@ -125,6 +145,7 @@
 				E11473B02CBE0F0A00318EE4 /* VoiceInk.app */,
 				E11473C32CBE0F0B00318EE4 /* VoiceInkTests.xctest */,
 				E11473CD2CBE0F0B00318EE4 /* VoiceInkUITests.xctest */,
+				E2F0A0022F00000100000001 /* VoiceInkWatch.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -156,6 +177,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				E11473B22CBE0F0A00318EE4 /* VoiceInk */,
+				E2F0B0012F00000100000001 /* Shared */,
 			);
 			name = VoiceInk;
 			packageProductDependencies = (
@@ -216,6 +238,27 @@
 			productReference = E11473CD2CBE0F0B00318EE4 /* VoiceInkUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		E2F0A0092F00000100000001 /* VoiceInkWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E2F0A0082F00000100000001 /* Build configuration list for PBXNativeTarget "VoiceInkWatch" */;
+			buildPhases = (
+				E2F0A0032F00000100000001 /* Sources */,
+				E2F0A0042F00000100000001 /* Frameworks */,
+				E2F0A0052F00000100000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E2F0A0012F00000100000001 /* VoiceInkWatch */,
+				E2F0B0012F00000100000001 /* Shared */,
+			);
+			name = VoiceInkWatch;
+			productName = VoiceInkWatch;
+			productReference = E2F0A0022F00000100000001 /* VoiceInkWatch.app */;
+			productType = "com.apple.product-type.application.watchapp2";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -264,6 +307,7 @@
 				E11473AF2CBE0F0A00318EE4 /* VoiceInk */,
 				E11473C22CBE0F0B00318EE4 /* VoiceInkTests */,
 				E11473CC2CBE0F0B00318EE4 /* VoiceInkUITests */,
+				E2F0A0092F00000100000001 /* VoiceInkWatch */,
 			);
 		};
 /* End PBXProject section */
@@ -290,6 +334,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E2F0A0052F00000100000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -308,6 +359,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		E11473C92CBE0F0B00318EE4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E2F0A0032F00000100000001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -585,6 +643,58 @@
 			};
 			name = Release;
 		};
+		E2F0A0062F00000100000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V6J6A3VWY2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoiceInkWatch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VoiceInkWatch;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.prakashjoshipax.VoiceInk.watch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		E2F0A0072F00000100000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = V6J6A3VWY2;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoiceInkWatch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VoiceInkWatch;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.prakashjoshipax.VoiceInk.watch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -620,6 +730,15 @@
 			buildConfigurations = (
 				E11473DE2CBE0F0B00318EE4 /* Debug */,
 				E11473DF2CBE0F0B00318EE4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E2F0A0082F00000100000001 /* Build configuration list for PBXNativeTarget "VoiceInkWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E2F0A0062F00000100000001 /* Debug */,
+				E2F0A0072F00000100000001 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
